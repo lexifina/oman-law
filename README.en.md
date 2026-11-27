@@ -11,11 +11,11 @@ The law of the Sultanate of Oman as a git history: one file per article, one com
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is Oman's national law, which global-law reads at `oman/national/acts/`.
 
-**What is in it now:** 96 acts with 103 versions: the Basic Statute of the State (4 versions, 1996 to 2026), the Penal Code (4) and the Personal Data Protection Law (2), each with its dated history; and 93 other laws and royal decrees, each as its current text in one version. [`REPRODUCE.md`](REPRODUCE.md) lists every act; [`data/laws.csv`](data/laws.csv) every decree in the record.
+**What is in it now:** the Basic Statute of the State with its amendments; 3,104 royal decrees from 1974 to 2026 with the laws they issue (among them the Penal Code, the Civil Transactions Law, the Labour Law and the procedure codes); 1,936 ministerial decisions; 300 legal opinions of the Ministry of Justice and Legal Affairs; and decisions of the Supreme Committee on Covid-19. There is no case law yet. [`STRUCTURE.md`](STRUCTURE.md) sets out the folders; [`REPRODUCE.md`](REPRODUCE.md) says how the first files were made.
 
-The three acts with a history are in `nizam-asasi/`, `qanun-al-jaza/` and `himayat-al-bayanat/`; the others are in `rd/<year>/<number>/`, after the royal decree that issued them (`rd/1977/26/` is the Commercial Agencies Law, RD 26/77). Each folder holds the law's articles (`art-NNN.md`, `art-NNN-bis.md` for مكررا) and, where the source gives them, the issuing decree's preamble (`preamble.md`) and articles (`isdar-NN.md`); `data/paths.json` maps each act id to its folder.
+A law split into articles is a folder: `النظام-الأساسي-للدولة/` is the Basic Statute, and `المراسيم-السلطانية/<year>/<number>/` a law issued by royal decree (`المراسيم-السلطانية/2018/7/` is the Penal Code, RD 7/2018), holding its articles (`art-NNN.md`, `art-NNN-bis.md` for مكررا) and, where the source gives them, the issuing decree's preamble (`preamble.md`) and articles (`isdar-NN.md`); any other decree or decision is one file (`المراسيم-السلطانية/<year>/<number>.md`). `data/paths.json` maps each act id to its folder.
 
-The text is in Arabic, as Qanoon.om transcribes it from the Official Gazette. An English translation is not part of this record.
+The text is in Arabic, as Qanoon.om transcribes it from the Official Gazette; the legal opinions as the Ministry of Justice and Legal Affairs publishes them. An English translation is not part of this record.
 
 ## Questions as git commands
 
