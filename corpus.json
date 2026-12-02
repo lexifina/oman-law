@@ -1,0 +1,17 @@
+{
+ "corpus": "om/national/acts",
+ "path": "oman/national/acts",
+ "acts": 96,
+ "future_branch": "future",
+ "publisher": "Qanoon.om (transcription of the Official Gazette of Oman)",
+ "name": "Oman",
+ "code": "OM",
+ "language": "ar",
+ "coverage": "96 acts, 103 dated versions from 1976-12-15 to 2026-09-13",
+ "history": "in-force",
+ "history_from": "1976-12-15",
+ "record_to": "2026-11-03",
+ "checked_on": "2026-11-03",
+ "record_note": "Publisher: Qanoon.om (transcription of the Official Gazette of Oman).",
+ "in_force_trailer": "In-force"
+}
